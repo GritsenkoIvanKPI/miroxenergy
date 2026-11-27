@@ -910,7 +910,7 @@ a.c-card:active{transform:scale(.98)}
   .v-card.img{aspect-ratio:4/3}
 }
 @media (max-width:767px){
-  main .btn,.v-card .btn{display:flex;width:100%}
+  main .btn,.v-card .btn{display:flex;width:100%;flex-shrink:0}
   .hero-actions{flex-direction:column}
   .f-nav .btn{flex:1 1 0;width:auto}
   .f-nav:not(.can-back) .btn-line{display:none}
@@ -939,7 +939,6 @@ a.c-card:active{transform:scale(.98)}
   .opts:not(.pills){grid-template-columns:1fr}
   .opts:not(.pills) .opt label{display:grid;grid-template-columns:auto 1fr;column-gap:.85rem;row-gap:.1rem;align-items:center}
   .opts:not(.pills) .opt label svg{grid-row:span 2}
-  .hero-actions .btn{flex:1 1 100%}
 }
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .skip{position:fixed;left:1rem;top:1rem;z-index:100;padding:.75rem 1rem;border-radius:.5rem;background:var(--sun);color:var(--navy-900);font-family:var(--f-head);font-weight:600;transform:translateY(-200%);transition:transform .3s var(--ease-out)}
