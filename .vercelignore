@@ -1,0 +1,5 @@
+# Dateien, die im Repository bleiben, aber nicht öffentlich ausgeliefert werden
+README.md
+serve.mjs
+package.json
+.htaccess

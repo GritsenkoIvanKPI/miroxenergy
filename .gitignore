@@ -1,0 +1,19 @@
+# --- Arbeitsmaterial (bleibt lokal, nicht im Repository) ---
+photo/
+ref.png
+logo.jpeg
+*бриф*.txt
+text.txt
+CLAUDE.md
+SKILL*.md
+GEMINI*.md
+temporary screenshots/
+
+# --- System / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+.vercel
+.env*
