@@ -910,6 +910,10 @@ a.c-card:active{transform:scale(.98)}
   .v-card.img{aspect-ratio:4/3}
 }
 @media (max-width:767px){
+  main .btn,.v-card .btn{display:flex;width:100%}
+  .hero-actions{flex-direction:column}
+  .f-nav .btn{flex:1 1 0;width:auto}
+  .f-nav:not(.can-back) .btn-line{display:none}
   .legal{padding-bottom:6rem}
   .sec-head{margin-bottom:var(--s-5)}
 }
