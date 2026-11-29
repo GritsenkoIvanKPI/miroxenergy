@@ -62,10 +62,12 @@ Working material (`photo/`, `ref.png`, the brief, `CLAUDE.md`, screenshots) is e
 
 ## Before going live – checklist
 
-- [ ] **Contact details**: replace phone, email and address in the contact section of `index.html`, and add them to the JSON-LD (`<script type="application/ld+json">`).
+- [x] **Phone and email**: +49 151 24495513 · miroxenergy@gmail.com (contact section, call buttons, JSON-LD, Impressum, Datenschutz).
+- [ ] **Address**: replace the placeholder in the contact section of `index.html`, add it to the JSON-LD and the Impressum.
 - [ ] **Impressum / Datenschutz**: fill in all yellow `<mark>` placeholders and have the privacy policy legally reviewed. Then change `noindex, follow` to `index, follow` in both files.
 - [ ] **Forms**: both forms only show a success message for now. Connect them to a form service (e.g. Formspree, Web3Forms, Basin) or a Vercel function. See `// TODO` in the script of `index.html`.
-- [ ] **Social links**: the three icons in the contact section still point to `#`.
+- [x] **Instagram**: https://www.instagram.com/miroxenergy (contact section + JSON-LD `sameAs`).
+- [ ] **LinkedIn / WhatsApp**: these two icons in the contact section still point to `#`.
 - [ ] **Testimonials**: replace the example reviews with real ones.
 - [ ] **Google Search Console**: add the domain and submit `https://mirox-energy.de/sitemap.xml`.
 

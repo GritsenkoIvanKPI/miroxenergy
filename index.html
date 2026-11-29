@@ -32,7 +32,7 @@
 <meta name="twitter:description" content="Ihr Montagepartner für Photovoltaik in Deutschland: eigene Teams, eigene Ausrüstung, deutscher Koordinator 24/7 und Montagestart ab 2 Tagen.">
 <meta name="twitter:image" content="https://mirox-energy.de/og-image.jpg">
 
-<!-- Strukturierte Daten (TODO: Telefon, E-Mail und Adresse ergänzen, sobald bekannt) -->
+<!-- Strukturierte Daten (TODO: Adresse ergänzen, sobald bekannt) -->
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -56,6 +56,7 @@
     "name": "Deutschland"
    },
    "knowsAbout": [
+    "Dachaufmaß",
     "Photovoltaik-Montage",
     "Solarmodule",
     "Unterkonstruktion",
@@ -66,6 +67,14 @@
     "@type": "OfferCatalog",
     "name": "Leistungen",
     "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Dachbesichtigung und Aufmaß für Photovoltaikanlagen",
+       "areaServed": "DE"
+      }
+     },
      {
       "@type": "Offer",
       "itemOffered": {
@@ -115,7 +124,38 @@
       }
      }
     ]
-   }
+   },
+   "telephone": "+49 151 24495513",
+   "email": "miroxenergy@gmail.com",
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "contactType": "customer service",
+     "telephone": "+49 151 24495513",
+     "email": "miroxenergy@gmail.com",
+     "areaServed": "DE",
+     "availableLanguage": [
+      "German"
+     ],
+     "hoursAvailable": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+     }
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/miroxenergy"
+   ]
   },
   {
    "@type": "WebSite",
@@ -179,6 +219,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Wir montieren die Unterkonstruktion und die Module, verlegen die Kabel, prüfen die Qualität und übergeben das Objekt – auf Steil- und Flachdächern."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Besichtigen und vermessen Sie das Dach vor der Montage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Vor der Montage besichtigen wir das Dach, nehmen ein präzises Aufmaß und prüfen die verfügbare Fläche für die Module, die Dachbeschaffenheit und mögliche Hindernisse. So erkennen wir Probleme frühzeitig und bereiten das Dach optimal für die Planung der PV-Anlage vor."
      }
     },
     {
@@ -853,7 +901,7 @@ section{scroll-margin-top:5rem}
 .contact{background:var(--navy-950);color:#fff;padding-top:var(--s-8)}
 .c-grid{display:grid;gap:.75rem}
 @media (min-width:640px){.c-grid{grid-template-columns:1fr 1fr}}
-@media (min-width:1024px){.c-grid{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:1100px){.c-grid{grid-template-columns:repeat(4,1fr)}}
 .c-card{display:flex;flex-direction:column;gap:1.75rem;padding:1.35rem;border-radius:var(--r-sm);background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);transition:transform .5s var(--ease-spring),background-color .3s}
 a.c-card:hover{transform:translateY(-4px);background:rgba(255,255,255,.08)}
 a.c-card:active{transform:scale(.98)}
@@ -1099,8 +1147,16 @@ img,video{max-width:100%;height:auto}
       <div class="slider rv rv-d1" id="svcSlider">
         <div class="track">
           <article class="svc-card">
-            <div class="media soft"><img src="img/steildach-schiefer-1600.webp" srcset="img/steildach-schiefer-800.webp 800w, img/steildach-schiefer-1600.webp 1600w" sizes="(min-width:1024px) 300px, 84vw" width="1600" height="1200" alt="PV-Anlage auf einem Steildach mit Schieferoptik" loading="lazy" decoding="async"></div>
+            <div class="media soft"><img src="img/dachaufmass-drohne-1600.webp" srcset="img/dachaufmass-drohne-800.webp 800w, img/dachaufmass-drohne-1600.webp 1280w" sizes="(min-width:1024px) 300px, 84vw" width="1280" height="720" alt="Drohnenaufnahme eines Daches mit ausgelegten Montageschienen für die PV-Planung" loading="lazy" decoding="async"></div>
             <span class="num">01</span>
+            <h3 class="h3">Dachaufmaß</h3>
+            <p>Besichtigung vor&nbsp;Ort, präzises Aufmaß und&nbsp;Prüfung der&nbsp;Dachfläche&nbsp;– für&nbsp;eine&nbsp;Montage ohne&nbsp;Überraschungen.</p>
+            <div class="tags"><span class="tag">Aufmaß</span><span class="tag">Dachanalyse</span></div>
+            <a href="#anfrage" class="svc-go" data-pick="sonstiges">Anfragen <span class="ic"><svg width="16" height="16"><use href="#i-arrow-ur"/></svg></span></a>
+          </article>
+          <article class="svc-card">
+            <div class="media soft"><img src="img/steildach-schiefer-1600.webp" srcset="img/steildach-schiefer-800.webp 800w, img/steildach-schiefer-1600.webp 1600w" sizes="(min-width:1024px) 300px, 84vw" width="1600" height="1200" alt="PV-Anlage auf einem Steildach mit Schieferoptik" loading="lazy" decoding="async"></div>
+            <span class="num">02</span>
             <h3 class="h3"><span class="nw">Steildach-Montage</span></h3>
             <p>Montagesystem und&nbsp;Module für&nbsp;alle gängigen Dachtypen&nbsp;– sorgfältig, effizient und&nbsp;nach&nbsp;Projektvorgaben.</p>
             <div class="tags"><span class="tag">Ziegel</span><span class="tag">Beton</span><span class="tag">Blech</span></div>
@@ -1108,7 +1164,7 @@ img,video{max-width:100%;height:auto}
           </article>
           <article class="svc-card">
             <div class="media soft"><img src="img/flachdach-aufstaenderung-1600.webp" srcset="img/flachdach-aufstaenderung-800.webp 800w, img/flachdach-aufstaenderung-1600.webp 1600w" sizes="(min-width:1024px) 300px, 84vw" width="1600" height="1200" alt="Aufgeständerte Module auf einem Flachdach" loading="lazy" decoding="async"></div>
-            <span class="num">02</span>
+            <span class="num">03</span>
             <h3 class="h3"><span class="nw">Flachdach-Montage</span></h3>
             <p>Montagesysteme und&nbsp;Module auf&nbsp;Flachdächern&nbsp;– mit&nbsp;besonderem Augenmerk auf&nbsp;Präzision, Sicherheit&nbsp;und&nbsp;Qualität.</p>
             <div class="tags"><span class="tag">Aufständerung</span><span class="tag"><span class="nw">Ost-West</span></span></div>
@@ -1116,7 +1172,7 @@ img,video{max-width:100%;height:auto}
           </article>
           <article class="svc-card">
             <div class="media soft"><img src="img/haken-reihen-1600.webp" srcset="img/haken-reihen-800.webp 600w, img/haken-reihen-1600.webp 1200w" sizes="(min-width:1024px) 300px, 84vw" width="1200" height="1600" alt="Dachhaken und Montageschienen auf einem Ziegeldach" loading="lazy" decoding="async"></div>
-            <span class="num">03</span>
+            <span class="num">04</span>
             <h3 class="h3">Unterkonstruktionen</h3>
             <p>Dachhaken, Schienen und&nbsp;Montagesysteme&nbsp;– passend zum&nbsp;jeweiligen Dachtyp&nbsp;montiert.</p>
             <div class="tags"><span class="tag">Dachhaken</span><span class="tag">Schienensysteme</span></div>
@@ -1124,7 +1180,7 @@ img,video{max-width:100%;height:auto}
           </article>
           <article class="svc-card">
             <div class="media soft"><img src="img/module-falzdach-1600.webp" srcset="img/module-falzdach-800.webp 800w, img/module-falzdach-1600.webp 1600w" sizes="(min-width:1024px) 300px, 84vw" width="1600" height="1200" alt="Schwarze Solarmodule auf einem Stehfalzdach" loading="lazy" decoding="async"></div>
-            <span class="num">04</span>
+            <span class="num">05</span>
             <h3 class="h3">Modulmontage</h3>
             <p>Effiziente und&nbsp;präzise Modulinstallation mit&nbsp;hohem Anspruch an&nbsp;Ausführung, Optik&nbsp;und&nbsp;Zuverlässigkeit.</p>
             <div class="tags"><span class="tag">Full Black</span><span class="tag"><span class="nw">Glas-Glas</span></span></div>
@@ -1132,7 +1188,7 @@ img,video{max-width:100%;height:auto}
           </article>
           <article class="svc-card">
             <div class="media soft illus"><img src="img/pv-anlage-schema-1600.webp" srcset="img/pv-anlage-schema-800.webp 800w, img/pv-anlage-schema-1600.webp 1600w" sizes="(min-width:1024px) 300px, 84vw" width="1600" height="1067" alt="Schema einer Photovoltaikanlage mit Solarmodulen, Laderegler, Batteriespeicher, Wechselrichter und Zähler" loading="lazy" decoding="async"></div>
-            <span class="num">05</span>
+            <span class="num">06</span>
             <h3 class="h3">Kabelverlegung</h3>
             <p>Sorgfältige Verlegung und&nbsp;Befestigung von&nbsp;Kabeln sowie alle vorgesehenen Montagearbeiten im&nbsp;Rahmen unseres&nbsp;Leistungsumfangs.</p>
             <div class="tags"><span class="tag"><span class="nw">DC-Leitungen</span></span><span class="tag">Befestigung</span></div>
@@ -1140,7 +1196,7 @@ img,video{max-width:100%;height:auto}
           </article>
           <article class="svc-card">
             <div class="media soft"><img src="img/team-geruest-1600.webp" srcset="img/team-geruest-800.webp 800w, img/team-geruest-1600.webp 1600w" sizes="(min-width:1024px) 300px, 84vw" width="1600" height="1200" alt="Montagefahrzeug und Gerüst an einer Baustelle" loading="lazy" decoding="async"></div>
-            <span class="num">06</span>
+            <span class="num">07</span>
             <h3 class="h3">Teamverstärkung</h3>
             <p>Zuverlässige Montageteams <span class="nw">für&nbsp;PV-Firmen</span>, Bauträger und&nbsp;GU&nbsp;– kurzfristig, flexibel und&nbsp;mit&nbsp;eigener&nbsp;Ausrüstung.</p>
             <div class="tags"><span class="tag">Subunternehmer</span><span class="tag">B2B</span></div>
@@ -1149,7 +1205,7 @@ img,video{max-width:100%;height:auto}
         </div>
       </div>
       <div class="svc-ctl-wrap">
-        <div class="slider-count mono" id="svcCount">01/06</div>
+        <div class="slider-count mono" id="svcCount">01/07</div>
         <div class="slider-ctl">
           <div class="bar"><i id="svcBar"></i></div>
           <div class="arrows">
@@ -1407,7 +1463,7 @@ img,video{max-width:100%;height:auto}
           <div class="fig-l">Volle Flexibilität bei&nbsp;Terminen und&nbsp;Umfang</div>
           <div class="btns">
             <a href="#anfrage" class="btn">Projekt anfragen <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg></a>
-            <a href="#kontakt" class="btn btn-ghost">Direkt anrufen</a>
+            <a href="tel:+4915124495513" class="btn btn-ghost">Direkt anrufen</a>
           </div>
         </div>
       </div>
@@ -1491,7 +1547,7 @@ img,video{max-width:100%;height:auto}
     </div>
     <div class="tl" id="tl" aria-hidden="true"><div class="tl-fill" id="tlFill"></div><div class="tl-dot" id="tlDot">01</div></div>
     <ol class="steps" id="steps">
-      <li class="step rv"><span class="mono">Schritt: 01</span><h3 class="h4">Projektanfrage</h3><p class="tight">Sie&nbsp;schicken die&nbsp;Eckdaten, wir&nbsp;klären Umfang und&nbsp;Termine&nbsp;– schnell und&nbsp;unkompliziert.</p></li>
+      <li class="step rv"><span class="mono">Schritt: 01</span><h3 class="h4">Anfrage &amp;&nbsp;Aufmaß</h3><p class="tight">Sie&nbsp;schicken die&nbsp;Eckdaten, wir&nbsp;besichtigen und&nbsp;vermessen das&nbsp;Dach und&nbsp;klären die&nbsp;Termine.</p></li>
       <li class="step rv rv-d1"><span class="mono">Schritt: 02</span><h3 class="h4">Unterkonstruktion</h3><p class="tight">Fachgerechte Montage von&nbsp;Haken, Schienen und&nbsp;Systemen&nbsp;– passend zum&nbsp;Dachtyp.</p></li>
       <li class="step rv rv-d2"><span class="mono">Schritt: 03</span><h3 class="h4">Modulmontage</h3><p class="tight">Präzise Montage und&nbsp;Ausrichtung der&nbsp;Module&nbsp;– sauber und&nbsp;sicher.</p></li>
       <li class="step rv rv-d3"><span class="mono">Schritt: 04</span><h3 class="h4">Prüfung &amp;&nbsp;Übergabe</h3><p class="tight">Prüfung der&nbsp;Montage und&nbsp;Übergabe an&nbsp;den&nbsp;Auftraggeber.</p></li>
@@ -1579,6 +1635,10 @@ img,video{max-width:100%;height:auto}
           <div class="ans"><div><p>Wir&nbsp;montieren die&nbsp;Unterkonstruktion und&nbsp;die&nbsp;Module, verlegen die&nbsp;Kabel, prüfen die&nbsp;Qualität und&nbsp;übergeben das&nbsp;Objekt&nbsp;– auf&nbsp;Steil-&nbsp;und&nbsp;Flachdächern.</p></div></div>
         </div>
         <div class="qa">
+          <button aria-expanded="false">Besichtigen und&nbsp;vermessen Sie&nbsp;das&nbsp;Dach&nbsp;vor&nbsp;der&nbsp;Montage?<span class="pm" aria-hidden="true"></span></button>
+          <div class="ans"><div><p>Ja. Vor&nbsp;der&nbsp;Montage besichtigen wir&nbsp;das&nbsp;Dach, nehmen ein&nbsp;präzises Aufmaß und&nbsp;prüfen die&nbsp;verfügbare Fläche für&nbsp;die&nbsp;Module, die&nbsp;Dachbeschaffenheit und&nbsp;mögliche Hindernisse. So&nbsp;erkennen wir&nbsp;Probleme frühzeitig und&nbsp;bereiten das&nbsp;Dach optimal für&nbsp;die&nbsp;Planung <span class="nw">der&nbsp;PV-Anlage&nbsp;vor.</span></p></div></div>
+        </div>
+        <div class="qa">
           <button aria-expanded="false">Wie&nbsp;werden die&nbsp;Preise&nbsp;kalkuliert?<span class="pm" aria-hidden="true"></span></button>
           <div class="ans"><div><p>Jedes Projekt wird individuell kalkuliert&nbsp;– abhängig von&nbsp;Dachtyp, Anlagengröße und&nbsp;Zeitrahmen. Unsere Preise sind&nbsp;konkurrenzfähig: Sprechen Sie&nbsp;mit&nbsp;uns, wir&nbsp;finden eine&nbsp;gemeinsame&nbsp;Lösung.</p></div></div>
         </div>
@@ -1651,12 +1711,12 @@ img,video{max-width:100%;height:auto}
       <h2 class="h2"><span class="nw">Direkter Draht</span> <span class="nw">zu&nbsp;uns</span></h2>
     </div>
     <div class="c-grid rv rv-d1">
-      <a href="tel:+490000000000" class="c-card"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><span class="k">Telefon</span><b>+49 000 000 00&nbsp;00</b></div></a>
-      <a href="mailto:info@mirox-energy.de" class="c-card"><span class="ic"><svg><use href="#i-mail"/></svg></span><div><span class="k"><span class="nw">E-Mail</span></span><b>info@<span class="nw">mirox-energy</span>.de</b></div></a>
+      <a href="tel:+4915124495513" class="c-card"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><span class="k">Telefon</span><b><span class="nw">+49&nbsp;151&nbsp;24495513</span></b></div></a>
+      <a href="mailto:miroxenergy@gmail.com" class="c-card"><span class="ic"><svg><use href="#i-mail"/></svg></span><div><span class="k"><span class="nw">E-Mail</span></span><b>miroxenergy@gmail.com</b></div></a>
       <div class="c-card"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><span class="k">Adresse</span><b><span class="nw">Musterstraße 1,</span> <span class="nw">00000 Musterstadt</span></b></div></div>
       <div class="c-card"><span class="ic"><svg><use href="#i-chat"/></svg></span><div><span class="k">Social Media</span>
         <div class="socials">
-          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+          <a href="https://www.instagram.com/miroxenergy" target="_blank" rel="noopener" aria-label="Mirox Energy auf Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
           <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 9h3v10H5zM6.5 4.5a1.75 1.75 0 110 3.5 1.75 1.75 0 010-3.5zM10 9h2.9v1.4c.4-.8 1.5-1.6 3-1.6 3.1 0 3.6 2 3.6 4.6V19h-3v-4.9c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5v5H10z"/></svg></a>
           <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 20l1.2-4A8 8 0 1112 20a8 8 0 01-3.9-1z"/><path d="M9 9.2c.2 2.3 2.8 4.8 5 5l1.2-1.2-1.8-1-1 .7c-.8-.4-1.5-1.1-1.9-1.9l.7-1-1-1.8z" fill="currentColor" stroke="none"/></svg></a>
         </div>
@@ -1677,7 +1737,7 @@ img,video{max-width:100%;height:auto}
       </div>
       <div>
         <p class="foot-h">Leistungen</p>
-        <ul><li><a href="#leistungen"><span class="nw">PV-Montage</span> Steildach</a></li><li><a href="#leistungen"><span class="nw">PV-Montage</span> Flachdach</a></li><li><a href="#leistungen">Unterkonstruktionen</a></li><li><a href="#leistungen">Kabelverlegung</a></li><li><a href="#anfrage">Projekt anfragen</a></li></ul>
+        <ul><li><a href="#leistungen">Dachaufmaß</a></li><li><a href="#leistungen"><span class="nw">PV-Montage</span> Steildach</a></li><li><a href="#leistungen"><span class="nw">PV-Montage</span> Flachdach</a></li><li><a href="#leistungen">Unterkonstruktionen</a></li><li><a href="#leistungen">Kabelverlegung</a></li><li><a href="#anfrage">Projekt anfragen</a></li></ul>
       </div>
     </footer>
     <svg class="wordmark" viewBox="9 -143 573.5 145.5" aria-hidden="true" focusable="false">
@@ -1702,7 +1762,7 @@ img,video{max-width:100%;height:auto}
 </div>
 <!-- mobile bar -->
 <div class="mbar" id="mbar">
-  <a href="tel:+490000000000" class="btn btn-ghost">Anrufen</a>
+  <a href="tel:+4915124495513" class="btn btn-ghost">Anrufen</a>
   <a href="#anfrage" class="btn">Projekt anfragen</a>
 </div>
 
