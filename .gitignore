@@ -17,3 +17,7 @@ Thumbs.db
 node_modules/
 .vercel
 .env*
+
+# Diagramm-Quelldateien (Web-Versionen liegen in img/)
+shema.jpg
+shema-hq.jpg
