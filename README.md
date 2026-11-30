@@ -63,7 +63,7 @@ Working material (`photo/`, `ref.png`, the brief, `CLAUDE.md`, screenshots) is e
 ## Before going live – checklist
 
 - [x] **Phone and email**: +49 151 24495513 · miroxenergy@gmail.com (contact section, call buttons, JSON-LD, Impressum, Datenschutz).
-- [ ] **Address**: replace the placeholder in the contact section of `index.html`, add it to the JSON-LD and the Impressum.
+- [x] **Address**: Janickiego 23D, 60-542 Poznań, Poland (contact section, JSON-LD, Impressum, Datenschutz).
 - [ ] **Impressum / Datenschutz**: fill in all yellow `<mark>` placeholders and have the privacy policy legally reviewed. Then change `noindex, follow` to `index, follow` in both files.
 - [ ] **Forms**: both forms only show a success message for now. Connect them to a form service (e.g. Formspree, Web3Forms, Basin) or a Vercel function. See `// TODO` in the script of `index.html`.
 - [x] **Instagram**: https://www.instagram.com/miroxenergy (contact section + JSON-LD `sameAs`).
